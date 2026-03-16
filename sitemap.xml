@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+    <loc>https://ui.nafij.me/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.nafij.me/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.nafijrahaman.me/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui-nafij.vercel.app/"/>
+    <lastmod>2026-03-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://ui.nafij.me/author.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.nafij.me/author.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.nafijrahaman.me/author.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui-nafij.vercel.app/author.html"/>
+    <lastmod>2026-03-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>
