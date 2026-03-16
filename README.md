@@ -12,7 +12,8 @@ A free, open-source colour toolkit and UI design effects reference built by **Na
 ## 🚀 Live Demo
 
 - **Primary:** [ui.nafij.me](https://ui.nafij.me)
-- **Mirror:** [ui-nafij.vercel.app](https://ui-nafij.vercel.app)
+- **Mirror 1:** [ui.nafijrahaman.me](https://ui.nafijrahaman.me)
+- **Mirror 2:** [ui-nafij.vercel.app](https://ui-nafij.vercel.app)
 
 ---
 
@@ -78,7 +79,7 @@ No install. No build. Just open in browser.
 **Nafij Rahaman** — Full Stack Developer & AI Enthusiast from Bangladesh 🇧🇩
 
 - 🌐 Website: [nafijrahaman.me](https://nafijrahaman.me) | [nafij.me](https://nafij.me)
-- 🎨 ColourUI: [ui.nafij.me](https://ui.nafij.me) | [ui-nafij.vercel.app](https://ui-nafij.vercel.app)
+- 🎨 ColourUI: [ui.nafij.me](https://ui.nafij.me) | [ui.nafijrahaman.me](https://ui.nafijrahaman.me) | [ui-nafij.vercel.app](https://ui-nafij.vercel.app)
 - 📧 Email: nafijthepro@gmail.com
 - 🐦 Twitter: [@nafijrahaman](https://twitter.com/nafijrahaman)
 - 📸 Instagram: [@nafijrahaman](https://instagram.com/nafijrahaman)
