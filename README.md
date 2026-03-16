@@ -65,8 +65,7 @@ ui_ux/
 ## 🚀 Getting Started
 
 ```bash
-git clone https://github.com/nafijrahaman/domain-pro.git
-cd domain-pro/ui_ux
+git clone https://github.com/nafijrahaman/ColourUI_NAFIJ
 open index.html
 ```
 
